@@ -70,8 +70,24 @@ serenet-software/
 
 ## 📸 Capturas
 
-*(Agrega aquí imágenes del Dashboard, el Mapa Operativo y el registro de incidencias para que el repositorio se vea más completo. Puedes arrastrarlas directamente al editor de este README en GitHub.)*
+*Inicio de sesión*
 <img width="2560" height="1282" alt="image" src="https://github.com/user-attachments/assets/d3a6aa39-cd9f-4cf9-8f4f-5986f77997db" />
+*Inicio & Dashboard*
+<img width="2560" height="1297" alt="image" src="https://github.com/user-attachments/assets/d2002782-cb42-4881-85ac-861a9c8c14d0" />
+*Mapa Operativo*
+<img width="2560" height="1299" alt="image" src="https://github.com/user-attachments/assets/80e08c55-688b-4ecb-a8c3-e2efe91d3662" />
+*Total de reportes*
+<img width="2560" height="1303" alt="image" src="https://github.com/user-attachments/assets/ee48120f-1658-46f3-8bee-e90a2480c73e" />
+*Registrar incidencias / Adjuntar archivos*
+<img width="2560" height="1302" alt="image" src="https://github.com/user-attachments/assets/2c8ec9b4-ccc8-46b8-afcc-65b6ff738bc4" />
+<img width="2560" height="1301" alt="image" src="https://github.com/user-attachments/assets/fe51da2e-2404-41f7-a3b9-9d163142883d" />
+*Excel import/export*
+<img width="2560" height="1304" alt="image" src="https://github.com/user-attachments/assets/5132a32b-f78f-4e89-9e10-7b541e65c30d" />
+*Bitácora del sistema*
+<img width="2560" height="1294" alt="image" src="https://github.com/user-attachments/assets/3a5c59cf-66b6-4705-84ab-9fbcd552591a" />
+*Boletín municipal*
+<img width="2560" height="1305" alt="image" src="https://github.com/user-attachments/assets/2c4c9286-30f4-4eef-a7f4-5be02257ac78" />
+
 
 ---
 
