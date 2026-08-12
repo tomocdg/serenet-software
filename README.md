@@ -55,7 +55,7 @@ No necesitas ningún servidor local: puedes abrirlo con doble clic.
 | Rol                  | Correo                     | Contraseña |
 |-----------------------|------------------------------|------------|
 | Serenazgo (campo)     | `serenazgo@gmail.com`       | `1234`     |
-| Centro de Monitoreo   | *(ver objeto de cuentas en el código fuente)* | — |
+| Centro de Monitoreo   | `centrogo@gmail.com`       | `1234`     |
 
 ---
 
@@ -71,6 +71,7 @@ serenet-software/
 ## 📸 Capturas
 
 *(Agrega aquí imágenes del Dashboard, el Mapa Operativo y el registro de incidencias para que el repositorio se vea más completo. Puedes arrastrarlas directamente al editor de este README en GitHub.)*
+<img width="2560" height="1282" alt="image" src="https://github.com/user-attachments/assets/d3a6aa39-cd9f-4cf9-8f4f-5986f77997db" />
 
 ---
 
